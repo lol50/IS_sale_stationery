@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+build/
+dist/
+*.spec.bak
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+.vscode/
+.idea/
+postgres_data/
+
+# Database password encryption key (see client/app/tools/db_secret.py)
+master.key
+client/app/core/_master_key.py
