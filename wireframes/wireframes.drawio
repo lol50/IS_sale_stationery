@@ -1,0 +1,1516 @@
+<mxfile host="Electron" agent="generator" pages="13">
+  <diagram id="p1" name="Рис. 1 – Окно входа">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="380" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="380" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="Вход в систему" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="20" width="240" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="—      ☐      ✕" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="290" y="20" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="ИС сети магазинов канцтоваров" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=14;align=center;verticalAlign=middle;fontColor=#000000;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="66" width="356" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="Логин:" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="112" width="60" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="Логин" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=6;fontColor=#9e9e9e;" vertex="1" parent="1">
+          <mxGeometry x="100" y="112" width="286" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="Пароль:" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="148" width="60" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="Пароль" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=6;fontColor=#9e9e9e;" vertex="1" parent="1">
+          <mxGeometry x="100" y="148" width="286" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="Войти" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="34" y="196" width="352" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="Подключение к БД…" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="34" y="236" width="352" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p12" name="Рис. 2 – Подключение к базе данных">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="480" height="350" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="480" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="Подключение к базе данных" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="20" width="340" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="—      ☐      ✕" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="390" y="20" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="Укажите параметры подключения к серверу базы данных PostgreSQL." style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="60" width="452" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="Сервер:" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="96" width="120" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="localhost" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=6;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="160" y="96" width="326" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="Порт:" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="132" width="120" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="5432" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=6;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="160" y="132" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="▴&lt;br&gt;▾" style="text;html=1;fontFamily=Segoe UI;fontSize=8;align=center;verticalAlign=middle;fontColor=#4d4d4d;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="244" y="133" width="14" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="База данных:" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="168" width="120" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="stationery" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=6;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="160" y="168" width="326" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="Пользователь:" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="204" width="120" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="stationery" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=6;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="160" y="204" width="326" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="Пароль (зашифр.):" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="240" width="124" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="●●●●●●●●●●●●" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=6;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="160" y="240" width="180" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="Зашифровать пароль…" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="346" y="240" width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="Вставьте зашифрованный пароль, выданный администратором. Обычный пароль не принимается." style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;align=left;verticalAlign=top;fontColor=#6d6d6d;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="276" width="452" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="Проверить подключение" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="34" y="322" width="170" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" value="Сохранить" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="316" y="322" width="82" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="Отмена" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="404" y="322" width="82" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p13" name="Рис. 3 – Шифрование пароля БД">
+    <mxGraphModel dx="802" dy="565" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="290" width="460" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="30" width="460" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" parent="1" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" value="Шифрование пароля БД" vertex="1">
+          <mxGeometry height="30" width="320" x="32" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" parent="1" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" value="—      ☐      ✕" vertex="1">
+          <mxGeometry height="30" width="100" x="370" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" parent="1" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" value="Пароль БД:" vertex="1">
+          <mxGeometry height="26" width="150" x="34" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" parent="1" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=6;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="26" width="280" x="186" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" parent="1" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" value="Повтор пароля:" vertex="1">
+          <mxGeometry height="26" width="150" x="34" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" parent="1" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=6;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="26" width="280" x="186" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" value="Зашифровать" vertex="1">
+          <mxGeometry height="26" width="110" x="186" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" parent="1" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" value="Зашифрованный пароль:" vertex="1">
+          <mxGeometry height="26" width="150" x="34" y="174" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" parent="1" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f0f0f0;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=6;fontColor=#000000;" value="enc:v1:gAAAAABnX2k9Qm7x…" vertex="1">
+          <mxGeometry height="26" width="280" x="186" y="174" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" parent="1" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;align=left;verticalAlign=top;fontColor=#6d6d6d;spacing=0;" value="Передавайте сотрудникам только зашифрованный пароль. Исходный пароль не сохраняется." vertex="1">
+          <mxGeometry height="34" width="432" x="34" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" value="Копировать" vertex="1">
+          <mxGeometry height="28" width="100" x="34" y="262" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" value="Использовать" vertex="1">
+          <mxGeometry height="28" width="90" x="294" y="262" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" value="Закрыть" vertex="1">
+          <mxGeometry height="28" width="76" x="390" y="262" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p2" name="Рис. 4 – Главное окно (администратор)">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1000" height="640" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1000" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="ИС сети магазинов канцтоваров" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="20" width="860" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="—      ☐      ✕" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="910" y="20" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;" vertex="1" parent="1">
+          <mxGeometry x="30" y="88" width="980" height="538" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="Товары" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#4d4d4d;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="60" width="69" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="Категории" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="99" y="62" width="90" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="Магазины" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="189" y="62" width="83" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="Поставщики" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="272" y="62" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="Сотрудники" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="369" y="62" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="Остатки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="466" y="62" width="76" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="Поставки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="542" y="62" width="83" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="Продажи" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="625" y="62" width="76" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;" vertex="1" parent="1">
+          <mxGeometry x="20" y="634" width="1000" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="Пользователь: Администратор системы (Администратор)" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="634" width="978" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="Поиск по названию или артикулу..." style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=6;fontColor=#9e9e9e;" vertex="1" parent="1">
+          <mxGeometry x="40" y="104" width="730" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="Все категории" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="780" y="104" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="980" y="104" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="Добавить" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="140" width="85" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" value="Изменить" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="131" y="140" width="85" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="Активировать/Деактивировать" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="222" y="140" width="217" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" value="Обновить" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="445" y="140" width="85" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="176" width="960" height="436" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" value="ID" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="176" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" value="Название" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="94" y="176" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" value="Артикул" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="418" y="176" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="Категория" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="547" y="176" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" value="Цена" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="795" y="176" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" value="Активен" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="903" y="176" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" value="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="202" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" value="Тетрадь 12 листов, клетка" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="202" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" value="NB-012" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="202" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" value="Тетради" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="202" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" value="18.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="202" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="202" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" value="2" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="228" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" value="Тетрадь 48 листов, линия" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="228" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" value="NB-048" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="228" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" value="Тетради" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="228" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c42" value="55.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="228" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="228" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c44" value="3" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#cce0ff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="254" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c45" value="Ручка шариковая синяя" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#cce0ff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="254" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c46" value="PN-BL-01" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#cce0ff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="254" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c47" value="Ручки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#cce0ff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="254" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c48" value="25.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#cce0ff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="254" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c49" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#cce0ff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="254" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c50" value="4" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="280" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c51" value="Ручка гелевая чёрная" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="280" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c52" value="PN-BK-02" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="280" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c53" value="Ручки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="280" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c54" value="45.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="280" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c55" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="280" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c56" value="5" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="306" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c57" value="Карандаш чернографитный HB" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="306" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c58" value="PC-HB-01" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="306" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c59" value="Карандаши" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="306" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c60" value="15.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="306" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c61" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="306" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c62" value="6" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="332" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c63" value="Бумага офисная А4, 500 листов" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="332" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c64" value="PP-A4-500" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="332" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c65" value="Бумага" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="332" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c66" value="320.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="332" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c67" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="332" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c68" value="7" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="358" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c69" value="Папка-скоросшиватель А4" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="358" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c70" value="FL-A4-01" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="358" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c71" value="Папки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="358" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c72" value="30.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="358" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c73" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="358" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c74" value="8" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="384" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c75" value="Ластик канцелярский" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="384" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c76" value="ER-001" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="384" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c77" value="Канцелярские принадлежности" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="384" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c78" value="12.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="384" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c79" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="384" width="97" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p3" name="Рис. 5 – Главное окно (сотрудник)">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1000" height="640" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1000" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="ИС сети магазинов канцтоваров" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="20" width="860" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="—      ☐      ✕" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="910" y="20" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;" vertex="1" parent="1">
+          <mxGeometry x="30" y="88" width="980" height="538" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="Товары" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#4d4d4d;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="60" width="69" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="Остатки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="99" y="62" width="76" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="Продажи" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="175" y="62" width="76" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;" vertex="1" parent="1">
+          <mxGeometry x="20" y="634" width="1000" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="Пользователь: Петрова Мария Ивановна (Сотрудник)" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="634" width="978" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="Поиск по названию или артикулу..." style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=6;fontColor=#9e9e9e;" vertex="1" parent="1">
+          <mxGeometry x="40" y="104" width="730" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="Все категории" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="780" y="104" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="980" y="104" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="Обновить" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="140" width="85" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="176" width="960" height="436" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="ID" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="176" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="Название" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="94" y="176" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="Артикул" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="418" y="176" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="Категория" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="547" y="176" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" value="Цена" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="795" y="176" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="Активен" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="903" y="176" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" value="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="202" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" value="Тетрадь 12 листов, клетка" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="202" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" value="NB-012" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="202" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" value="Тетради" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="202" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" value="18.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="202" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="202" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" value="2" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="228" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" value="Тетрадь 48 листов, линия" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="228" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" value="NB-048" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="228" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" value="Тетради" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="228" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" value="55.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="228" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="228" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" value="3" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#cce0ff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="254" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" value="Ручка шариковая синяя" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#cce0ff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="254" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" value="PN-BL-01" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#cce0ff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="254" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" value="Ручки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#cce0ff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="254" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" value="25.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#cce0ff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="254" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#cce0ff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="254" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c42" value="4" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="280" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" value="Ручка гелевая чёрная" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="280" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c44" value="PN-BK-02" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="280" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c45" value="Ручки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="280" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c46" value="45.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="280" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c47" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="280" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c48" value="5" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="306" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c49" value="Карандаш чернографитный HB" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="306" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c50" value="PC-HB-01" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="306" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c51" value="Карандаши" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="306" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c52" value="15.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="306" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c53" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="306" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c54" value="6" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="332" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c55" value="Бумага офисная А4, 500 листов" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="332" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c56" value="PP-A4-500" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="332" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c57" value="Бумага" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="332" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c58" value="320.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="332" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c59" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="332" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c60" value="7" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="358" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c61" value="Папка-скоросшиватель А4" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="358" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c62" value="FL-A4-01" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="358" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c63" value="Папки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="358" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c64" value="30.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="358" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c65" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="358" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c66" value="8" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="384" width="54" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c67" value="Ластик канцелярский" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="94" y="384" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c68" value="ER-001" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="418" y="384" width="129" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c69" value="Канцелярские принадлежности" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="547" y="384" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c70" value="12.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="795" y="384" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c71" value="Да" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="903" y="384" width="97" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p4" name="Рис. 6 – Справочник «Категории»">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1000" height="640" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1000" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="ИС сети магазинов канцтоваров" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="20" width="860" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="—      ☐      ✕" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="910" y="20" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;" vertex="1" parent="1">
+          <mxGeometry x="30" y="88" width="980" height="538" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="Товары" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="30" y="62" width="69" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="Категории" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#4d4d4d;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="99" y="60" width="90" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="Магазины" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="189" y="62" width="83" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="Поставщики" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="272" y="62" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="Сотрудники" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="369" y="62" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="Остатки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="466" y="62" width="76" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="Поставки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="542" y="62" width="83" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="Продажи" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="625" y="62" width="76" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;" vertex="1" parent="1">
+          <mxGeometry x="20" y="634" width="1000" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="Пользователь: Администратор системы (Администратор)" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="634" width="978" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="Добавить" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="104" width="85" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="Изменить" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="131" y="104" width="85" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="Удалить" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="222" y="104" width="78" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="Обновить" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="306" y="104" width="85" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="140" width="960" height="472" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="ID" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="140" width="60" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" value="Название" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="140" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" value="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="166" width="60" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" value="Канцелярские принадлежности" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="100" y="166" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" value="2" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="192" width="60" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" value="Тетради" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="100" y="192" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="3" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="218" width="60" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" value="Ручки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="100" y="218" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" value="4" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="244" width="60" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" value="Карандаши" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="100" y="244" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" value="5" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="270" width="60" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" value="Бумага" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="100" y="270" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" value="6" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="296" width="60" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" value="Папки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="100" y="296" width="900" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p5" name="Рис. 7 – Форма товара">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="420" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="420" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="Товар" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="20" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="—      ☐      ✕" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="330" y="20" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="Название:" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="66" width="110" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="Ручка шариковая синяя" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=6;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="150" y="66" width="276" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="Артикул:" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="102" width="110" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="PN-BL-01" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=6;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="150" y="102" width="276" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="Категория:" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="138" width="110" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="Ручки" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="150" y="138" width="276" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="406" y="138" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="Цена:" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="174" width="110" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="25,00 ₽" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=20;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="150" y="174" width="276" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="▴&lt;br&gt;▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=9;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="408" y="174" width="12" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="Ед. измерения:" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="210" width="110" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="шт" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="150" y="210" width="276" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="406" y="210" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="OK" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="238" y="256" width="90" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="Отмена" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="336" y="256" width="90" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p6" name="Рис. 8 – Вкладка «Остатки»">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1000" height="640" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1000" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="ИС сети магазинов канцтоваров" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="20" width="860" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="—      ☐      ✕" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="910" y="20" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;" vertex="1" parent="1">
+          <mxGeometry x="30" y="88" width="980" height="538" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="Товары" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="30" y="62" width="69" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="Категории" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="99" y="62" width="90" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="Магазины" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="189" y="62" width="83" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="Поставщики" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="272" y="62" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="Сотрудники" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="369" y="62" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="Остатки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#4d4d4d;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="466" y="60" width="76" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="Поставки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="542" y="62" width="83" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="Продажи" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="625" y="62" width="76" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;" vertex="1" parent="1">
+          <mxGeometry x="20" y="634" width="1000" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="Пользователь: Администратор системы (Администратор)" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="634" width="978" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="Все магазины" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="104" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="104" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="Поиск по товару..." style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=6;fontColor=#9e9e9e;" vertex="1" parent="1">
+          <mxGeometry x="310" y="104" width="595" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="Обновить" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="915" y="104" width="85" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="140" width="960" height="472" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="Магазин" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="140" width="320" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" value="Товар" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="140" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" value="Количество" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="840" y="140" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" value="Магазин №1 (ул. Ленина, 10)" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="166" width="320" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" value="Тетрадь 12 листов, клетка" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="360" y="166" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" value="120" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="840" y="166" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="Магазин №1 (ул. Ленина, 10)" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="192" width="320" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" value="Ручка шариковая синяя" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="360" y="192" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" value="200" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="840" y="192" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" value="Магазин №1 (ул. Ленина, 10)" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="218" width="320" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" value="Бумага офисная А4, 500 листов" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="360" y="218" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" value="40" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="840" y="218" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" value="Магазин №2 (пр. Мира, 25)" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="244" width="320" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" value="Тетрадь 48 листов, линия" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="360" y="244" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" value="80" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="840" y="244" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" value="Магазин №2 (пр. Мира, 25)" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="270" width="320" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" value="Ручка гелевая чёрная" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="360" y="270" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" value="150" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="840" y="270" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" value="Магазин №2 (пр. Мира, 25)" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="296" width="320" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c42" value="Ластик канцелярский" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="360" y="296" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" value="5" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="840" y="296" width="160" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p7" name="Рис. 9 – Вкладка «Продажи»">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1000" height="640" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1000" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="ИС сети магазинов канцтоваров" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="20" width="860" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="—      ☐      ✕" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="910" y="20" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;" vertex="1" parent="1">
+          <mxGeometry x="30" y="88" width="980" height="538" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="Товары" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="30" y="62" width="69" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="Категории" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="99" y="62" width="90" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="Магазины" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="189" y="62" width="83" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="Поставщики" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="272" y="62" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="Сотрудники" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="369" y="62" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="Остатки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="466" y="62" width="76" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="Поставки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="542" y="62" width="83" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="Продажи" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#4d4d4d;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="625" y="60" width="76" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;" vertex="1" parent="1">
+          <mxGeometry x="20" y="634" width="1000" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="Пользователь: Администратор системы (Администратор)" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="634" width="978" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="Все магазины" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="104" width="250" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="270" y="104" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="Все сотрудники" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="300" y="104" width="230" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="510" y="104" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="540" y="110" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="Фильтр по дате" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="560" y="104" width="101" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" value="02.09.2026" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="671" y="104" width="120" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="771" y="104" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" value="02.10.2026" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="801" y="104" width="120" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="901" y="104" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" value="Новая продажа" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="140" width="120" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="Обновить" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="166" y="140" width="85" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="176" width="960" height="436" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" value="ID" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="176" width="52" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" value="Дата" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="92" y="176" width="157" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" value="Магазин" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="249" y="176" width="313" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" value="Сотрудник" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="562" y="176" width="313" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" value="Сумма" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="875" y="176" width="125" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" value="3" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="202" width="52" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" value="02.10.2026 12:40" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="92" y="202" width="157" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" value="Магазин №2 (пр. Мира, 25)" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="249" y="202" width="313" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" value="Сидоров Игорь Николаевич" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="562" y="202" width="313" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" value="135.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="875" y="202" width="125" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" value="2" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="228" width="52" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c42" value="01.10.2026 17:05" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="92" y="228" width="157" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" value="Магазин №1 (ул. Ленина, 10)" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="249" y="228" width="313" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c44" value="Петрова Мария Ивановна" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="562" y="228" width="313" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c45" value="640.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="875" y="228" width="125" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c46" value="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="254" width="52" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c47" value="01.10.2026 10:15" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="92" y="254" width="157" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c48" value="Магазин №1 (ул. Ленина, 10)" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="249" y="254" width="313" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c49" value="Петрова Мария Ивановна" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="562" y="254" width="313" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c50" value="535.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="875" y="254" width="125" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p8" name="Рис. 10 – Форма «Новая продажа»">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="640" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="640" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="Новая продажа" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="20" width="500" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="—      ☐      ✕" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="550" y="20" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="Магазин:" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="64" width="90" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="Магазин №1 (ул. Ленина, 10)" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="130" y="64" width="516" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="626" y="64" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="Добавить позицию" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="34" y="102" width="141" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="Итого: 535.00 ₽" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="446" y="102" width="200" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="34" y="136" width="612" height="252" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="Товар" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="34" y="136" width="290" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="Количество" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="324" y="136" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="Цена" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="404" y="136" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="Сумма" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="504" y="136" width="112" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="616" y="136" width="30" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="Ручка шариковая синяя (PN-BL-01)" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="36" y="164" width="286" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="302" y="164" width="14" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="10" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=20;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="326" y="164" width="76" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="▴&lt;br&gt;▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=9;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="384" y="164" width="12" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" value="25,00" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f0f0f0;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=20;fontColor=#9e9e9e;" vertex="1" parent="1">
+          <mxGeometry x="406" y="164" width="96" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="▴&lt;br&gt;▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=9;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="484" y="164" width="12" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" value="250.00" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="510" y="162" width="106" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" value="✕" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="618" y="164" width="26" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" value="Тетрадь 48 листов, линия (NB-048)" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="36" y="192" width="286" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="302" y="192" width="14" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" value="3" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=20;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="326" y="192" width="76" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="▴&lt;br&gt;▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=9;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="384" y="192" width="12" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" value="55,00" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f0f0f0;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=20;fontColor=#9e9e9e;" vertex="1" parent="1">
+          <mxGeometry x="406" y="192" width="96" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" value="▴&lt;br&gt;▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=9;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="484" y="192" width="12" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" value="165.00" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="510" y="190" width="106" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" value="✕" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="618" y="192" width="26" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" value="Карандаш чернографитный HB (PC-HB-01)" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="36" y="220" width="286" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="302" y="220" width="14" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" value="8" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=20;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="326" y="220" width="76" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" value="▴&lt;br&gt;▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=9;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="384" y="220" width="12" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" value="15,00" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f0f0f0;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=20;fontColor=#9e9e9e;" vertex="1" parent="1">
+          <mxGeometry x="406" y="220" width="96" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" value="▴&lt;br&gt;▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=9;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="484" y="220" width="12" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" value="120.00" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="510" y="218" width="106" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" value="✕" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="618" y="220" width="26" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c42" value="Отмена" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="556" y="400" width="90" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" value="Оформить продажу" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="407" y="400" width="141" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p9" name="Рис. 11 – Вкладка «Поставки»">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1000" height="640" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1000" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="ИС сети магазинов канцтоваров" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="20" width="860" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="—      ☐      ✕" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="910" y="20" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;" vertex="1" parent="1">
+          <mxGeometry x="30" y="88" width="980" height="538" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="Товары" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="30" y="62" width="69" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="Категории" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="99" y="62" width="90" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="Магазины" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="189" y="62" width="83" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="Поставщики" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="272" y="62" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="Сотрудники" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="369" y="62" width="97" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="Остатки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="466" y="62" width="76" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="Поставки" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#4d4d4d;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="542" y="60" width="83" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="Продажи" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ececec;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="625" y="62" width="76" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;" vertex="1" parent="1">
+          <mxGeometry x="20" y="634" width="1000" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="Пользователь: Администратор системы (Администратор)" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="634" width="978" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="Все магазины" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="104" width="250" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="270" y="104" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="Все поставщики" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="300" y="104" width="230" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="510" y="104" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="540" y="110" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="Фильтр по дате" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="560" y="104" width="101" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" value="02.09.2026" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="671" y="104" width="120" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="771" y="104" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" value="02.10.2026" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="801" y="104" width="120" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="901" y="104" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" value="Новая поставка" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="140" width="127" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="Обновить" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="173" y="140" width="85" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="176" width="960" height="436" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" value="ID" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="176" width="52" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" value="Дата" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="92" y="176" width="157" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" value="Магазин" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="249" y="176" width="313" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" value="Поставщик" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="562" y="176" width="313" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" value="Сумма" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="875" y="176" width="125" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" value="2" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="202" width="52" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" value="30.09.2026 09:30" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="92" y="202" width="157" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" value="Магазин №2 (пр. Мира, 25)" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="249" y="202" width="313" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" value="ИП Смирнов Д.А." style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="562" y="202" width="313" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" value="7 600.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="875" y="202" width="125" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" value="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="228" width="52" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c42" value="29.09.2026 14:20" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="92" y="228" width="157" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" value="Магазин №1 (ул. Ленина, 10)" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="249" y="228" width="313" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c44" value="ООО «КанцОпт»" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="562" y="228" width="313" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c45" value="12 450.00" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#bdbdbd;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="875" y="228" width="125" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p10" name="Рис. 12 – Форма «Новая поставка»">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="640" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="640" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="Новая поставка" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="20" width="500" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="—      ☐      ✕" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="550" y="20" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="Поставщик:" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="64" width="90" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="ООО «КанцОпт»" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="130" y="64" width="516" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="626" y="64" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="Магазин:" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="34" y="98" width="90" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="Магазин №1 (ул. Ленина, 10)" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="130" y="98" width="516" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="626" y="98" width="14" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="Добавить позицию" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="34" y="136" width="141" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="Итого: 8000.00 ₽" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="446" y="136" width="200" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="34" y="170" width="612" height="218" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="Товар" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="34" y="170" width="290" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="Количество" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="324" y="170" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="Цена" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="404" y="170" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="Сумма" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="504" y="170" width="112" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#e6e6e6;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="616" y="170" width="30" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="Бумага офисная А4, 500 листов (PP-A4-500)" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="36" y="198" width="286" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="302" y="198" width="14" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="20" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=20;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="326" y="198" width="76" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" value="▴&lt;br&gt;▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=9;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="384" y="198" width="12" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" value="250,00" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=20;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="406" y="198" width="96" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" value="▴&lt;br&gt;▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=9;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="484" y="198" width="12" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" value="5000.00" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="510" y="196" width="106" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" value="✕" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="618" y="198" width="26" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="Ручка гелевая чёрная (PN-BK-02)" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="36" y="226" width="286" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" value="▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="302" y="226" width="14" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" value="100" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=20;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="326" y="226" width="76" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" value="▴&lt;br&gt;▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=9;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="384" y="226" width="12" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" value="30,00" style="rounded=0;whiteSpace=nowrap;overflow=hidden;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;spacingRight=20;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="406" y="226" width="96" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" value="▴&lt;br&gt;▾" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=9;align=center;verticalAlign=middle;fontColor=#555555;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="484" y="226" width="12" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" value="3000.00" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="510" y="224" width="106" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" value="✕" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="618" y="226" width="26" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" value="Отмена" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="556" y="400" width="90" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" value="Оформить поставку" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="400" y="400" width="148" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p11" name="Рис. 13 – Диалоговые сообщения">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="450" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="450" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="Продажа" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="20" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="—      ☐      ✕" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="360" y="20" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="!" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fontSize=20;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="36" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="Недостаточно товара «Ручка шариковая синяя» на складе.&lt;br&gt;Доступно: 5 шт.&lt;br&gt;Запрошено: 10 шт." style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="92" y="62" width="360" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="OK" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="376" y="150" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="500" y="20" width="450" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#4d4d4d;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="500" y="20" width="450" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="Выход" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="512" y="20" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="—      ☐      ✕" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=right;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="840" y="20" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="?" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fontSize=20;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="520" y="70" width="36" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="Завершить работу приложения?" style="text;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=12;fontSize=12;align=left;verticalAlign=middle;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="572" y="62" width="360" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="Нет" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="856" y="150" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="Да" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="768" y="150" width="80" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
