@@ -3,6 +3,7 @@ from __future__ import annotations
 from typing import Sequence
 
 from sqlalchemy import select
+from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session, joinedload
 
 from app.models.stock import Stock
@@ -20,6 +21,15 @@ class StockRepository(BaseRepository[Stock]):
         if for_update:
             stmt = stmt.with_for_update()
         return session.scalars(stmt).first()
+
+    def increase(self, session: Session, store_id: int, product_id: int, quantity: int) -> None:
+        stmt = insert(Stock).values(store_id=store_id, product_id=product_id, quantity=quantity)
+        session.execute(
+            stmt.on_conflict_do_update(
+                constraint="uq_stock_store_product",
+                set_={"quantity": Stock.quantity + stmt.excluded.quantity},
+            )
+        )
 
     def list_by_store(
         self, session: Session, store_id: int, *, text: str | None = None

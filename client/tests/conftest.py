@@ -1,12 +1,15 @@
 from __future__ import annotations
 
+import os
+from dataclasses import replace
 from decimal import Decimal
 
 import pytest
 from sqlalchemy import text
 
+from app.core.config import get_database_settings
 from app.core.security import hash_password
-from app.db.session import get_engine, session_scope
+from app.db.session import configure_engine, session_scope
 from app.models.category import Category
 from app.models.enums import UserRole
 from app.models.product import Product
@@ -16,6 +19,7 @@ from app.models.user import User
 from app.services.auth_service import CurrentUser
 
 _TABLES = (
+    "audit_log",
     "users",
     "stocks",
     "purchase_items",
@@ -33,12 +37,27 @@ def pytest_configure(config: pytest.Config) -> None:
     config.addinivalue_line("markers", "no_db: test does not touch the database")
 
 
+@pytest.fixture(scope="session")
+def test_engine():
+    settings = get_database_settings()
+    test_name = os.getenv("STATIONERY_TEST_DATABASE", "")
+    if not test_name.endswith("_test") or test_name == settings.name:
+        pytest.fail(
+            "Задайте STATIONERY_TEST_DATABASE с именем отдельной базы, оканчивающимся на _test.",
+            pytrace=False,
+        )
+    engine = configure_engine(replace(settings, name=test_name))
+    yield engine
+    engine.dispose()
+
+
 @pytest.fixture(autouse=True)
 def clean_database(request: pytest.FixtureRequest):
     if request.node.get_closest_marker("no_db") is not None:
         yield
         return
-    with get_engine().begin() as conn:
+    engine = request.getfixturevalue("test_engine")
+    with engine.begin() as conn:
         conn.execute(text(f"TRUNCATE {', '.join(_TABLES)} RESTART IDENTITY CASCADE"))
     yield
 

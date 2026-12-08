@@ -20,7 +20,7 @@ def _validate_common(name: str, sku: str, price: Decimal, unit: str) -> None:
         raise ValidationError("Артикул не может быть пустым.")
     if not unit.strip():
         raise ValidationError("Укажите единицу измерения.")
-    if price <= 0:
+    if not price.is_finite() or price <= 0:
         raise ValidationError("Цена должна быть больше нуля.")
 
 
@@ -129,6 +129,6 @@ def parse_price(raw: str) -> Decimal:
         value = Decimal(raw.replace(",", "."))
     except (InvalidOperation, AttributeError) as exc:
         raise ValidationError("Некорректный формат цены.") from exc
-    if value <= 0:
+    if not value.is_finite() or value <= 0:
         raise ValidationError("Цена должна быть больше нуля.")
     return value

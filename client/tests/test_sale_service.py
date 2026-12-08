@@ -91,3 +91,32 @@ def test_employee_cannot_sell_in_another_store(
             other_store_id,
             [SaleItemInput(product_id=product.id, quantity=1, price=Decimal("18.00"))],
         )
+
+
+def test_sale_rejects_outdated_price(employee_actor: CurrentUser, store: Store, product: Product):
+    _set_stock(store.id, product.id, 5)
+    with session_scope() as session:
+        session.get(Product, product.id).price = Decimal("21.00")
+
+    items = [SaleItemInput(product.id, 2, product.price)]
+    with pytest.raises(ValidationError, match="Цена товара"):
+        SaleService().create_sale(employee_actor, store.id, items)
+
+    assert _stock_quantity(store.id, product.id) == 5
+    assert not SaleService().list_sales(employee_actor)
+
+
+@pytest.mark.parametrize("inactive_model", [Store, Product])
+def test_sale_rejects_inactive_store_or_product(
+    employee_actor: CurrentUser, store: Store, product: Product, inactive_model
+):
+    _set_stock(store.id, product.id, 5)
+    entity_id = store.id if inactive_model is Store else product.id
+    with session_scope() as session:
+        session.get(inactive_model, entity_id).is_active = False
+
+    with pytest.raises(ValidationError, match="отключён"):
+        SaleService().create_sale(employee_actor, store.id, [SaleItemInput(product.id, 1, product.price)])
+
+    assert _stock_quantity(store.id, product.id) == 5
+    assert not SaleService().list_sales(employee_actor)

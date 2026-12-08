@@ -16,7 +16,6 @@ from typing import Sequence
 
 from app.db.session import session_scope
 from app.models.purchase import Purchase, PurchaseItem
-from app.models.stock import Stock
 from app.repositories.product_repository import ProductRepository
 from app.repositories.purchase_repository import PurchaseRepository
 from app.repositories.stock_repository import StockRepository
@@ -76,7 +75,7 @@ class PurchaseService:
         for item in items:
             if item.quantity <= 0:
                 raise ValidationError("Количество должно быть больше нуля.")
-            if item.price <= 0:
+            if not item.price.is_finite() or item.price <= 0:
                 raise ValidationError("Закупочная цена должна быть больше нуля.")
 
         with session_scope() as session:
@@ -97,7 +96,7 @@ class PurchaseService:
             session.add(purchase)
             session.flush()
 
-            for item in items:
+            for item in sorted(items, key=lambda item: item.product_id):
                 product = self._products.get_by_id(session, item.product_id)
                 if product is None:
                     raise NotFoundError("Один из товаров не найден.")
@@ -112,16 +111,7 @@ class PurchaseService:
                 )
                 total += item.price * item.quantity
 
-                stock = self._stocks.get_by_store_and_product(
-                    session, store_id, item.product_id, for_update=True
-                )
-                if stock is None:
-                    stock = Stock(
-                        store_id=store_id, product_id=item.product_id, quantity=0
-                    )
-                    session.add(stock)
-                    session.flush()
-                stock.quantity += item.quantity
+                self._stocks.increase(session, store_id, item.product_id, item.quantity)
 
             purchase.total_amount = total
             session.flush()

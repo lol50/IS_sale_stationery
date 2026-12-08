@@ -14,7 +14,7 @@ from typing import Iterator
 from sqlalchemy import Engine, create_engine
 from sqlalchemy.orm import Session, sessionmaker
 
-from app.core.config import DatabaseSettings, get_database_settings
+from app.core.config import CONNECT_TIMEOUT_SECONDS, DatabaseSettings, get_database_settings
 
 SessionFactory = sessionmaker(autoflush=False, expire_on_commit=False, future=True)
 
@@ -26,7 +26,9 @@ def configure_engine(settings: DatabaseSettings) -> Engine:
     global _engine
     if _engine is not None:
         _engine.dispose()
-    _engine = create_engine(settings.url, pool_pre_ping=True, future=True)
+    _engine = create_engine(
+        settings.url, pool_pre_ping=True, connect_args={"connect_timeout": CONNECT_TIMEOUT_SECONDS}
+    )
     SessionFactory.configure(bind=_engine)
     return _engine
 

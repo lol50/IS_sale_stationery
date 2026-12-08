@@ -1,6 +1,8 @@
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 from decimal import Decimal
+from threading import Barrier
 
 import pytest
 
@@ -77,3 +79,27 @@ def test_employee_cannot_create_purchase(
             store.id,
             [PurchaseItemInput(product_id=product.id, quantity=1, price=Decimal("1.00"))],
         )
+
+
+def test_concurrent_purchases_create_one_stock_row(
+    admin_actor: CurrentUser, store: Store, supplier: Supplier, product: Product, monkeypatch
+):
+    start = Barrier(2)
+    increase = StockRepository.increase
+
+    def synchronized_increase(repo, session, store_id, product_id, quantity):
+        start.wait(timeout=10)
+        increase(repo, session, store_id, product_id, quantity)
+
+    monkeypatch.setattr(StockRepository, "increase", synchronized_increase)
+
+    def purchase(quantity: int):
+        return PurchaseService().create_purchase(
+            admin_actor, supplier.id, store.id, [PurchaseItemInput(product.id, quantity, Decimal("12.00"))]
+        )
+
+    with ThreadPoolExecutor(max_workers=2) as executor:
+        purchases = list(executor.map(purchase, [3, 7]))
+
+    assert purchases[0].id != purchases[1].id
+    assert _stock_quantity(store.id, product.id) == 10

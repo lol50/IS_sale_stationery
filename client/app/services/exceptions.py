@@ -55,10 +55,12 @@ def describe_error(exc: Exception) -> str:
     if isinstance(exc, AppError):
         return str(exc)
 
-    from sqlalchemy.exc import IntegrityError, OperationalError
+    from sqlalchemy.exc import DBAPIError, IntegrityError, OperationalError, TimeoutError
 
-    if isinstance(exc, OperationalError):
+    if isinstance(exc, (OperationalError, TimeoutError)) or (
+        isinstance(exc, DBAPIError) and exc.connection_invalidated
+    ):
         return "Не удалось подключиться к базе данных PostgreSQL. Проверьте соединение и повторите попытку."
     if isinstance(exc, IntegrityError):
-        return "Операция нарушает целостность данных (уникальность или связанные записи)."
-    return str(exc)
+        return "Операция нарушает ограничения целостности данных."
+    return "Не удалось выполнить операцию с базой данных."
