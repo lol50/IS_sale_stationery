@@ -3,10 +3,10 @@
 
 a = Analysis(
     ['app\\main.py'],
-    pathex=[],
+    pathex=[SPECPATH],
     binaries=[],
     datas=[],
-    hiddenimports=[],
+    hiddenimports=["app.core._master_key"],
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],

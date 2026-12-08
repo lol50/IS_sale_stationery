@@ -23,7 +23,7 @@ from app.services.sale_service import SaleItemInput, SaleService
 from app.services.store_service import StoreService
 from app.services.user_service import UserService
 from app.ui.dialogs.sale_dialog import SaleDialog
-from app.ui.widgets.searchable_combo import make_searchable
+from app.ui.widgets.searchable_combo import make_searchable, replace_options, selected_option_index
 
 
 class SalesWidget(QWidget):
@@ -36,42 +36,25 @@ class SalesWidget(QWidget):
         self._user_service = UserService()
 
         self._store_filter = QComboBox()
-        if actor.is_admin:
-            self._store_filter.addItem("Все магазины", userData=None)
-            for store in self._store_service.list_stores():
-                label = f"{store.name} ({store.address})" if getattr(store, "address", None) else store.name
-                self._store_filter.addItem(label, userData=store.id)
-            make_searchable(self._store_filter, placeholder="Все магазины (поиск)...")
-            if self._store_filter.lineEdit():
-                self._store_filter.lineEdit().textChanged.connect(self._on_filter_text_changed)
-        else:
-            own_store = next(
-                (s for s in self._store_service.list_stores() if s.id == actor.store_id), None
-            )
-            self._store_filter.addItem(own_store.name if own_store else "—", userData=actor.store_id)
-            self._store_filter.setEnabled(False)
-        self._store_filter.activated.connect(self.refresh)
-
         self._employee_filter = QComboBox()
-        self._employee_filter.addItem("Все сотрудники", userData=None)
         if actor.is_admin:
-            for user in self._user_service.list_users():
-                self._employee_filter.addItem(user.full_name, userData=user.id)
+            make_searchable(self._store_filter, placeholder="Все магазины (поиск)...")
             make_searchable(self._employee_filter, placeholder="Все сотрудники (поиск)...")
-            if self._employee_filter.lineEdit():
-                self._employee_filter.lineEdit().textChanged.connect(self._on_filter_text_changed)
-        self._employee_filter.activated.connect(self.refresh)
-        if not actor.is_admin:
+            for combo in (self._store_filter, self._employee_filter):
+                combo.activated.connect(self._refresh_rows)
+                combo.editTextChanged.connect(self._on_filter_text_changed)
+        else:
+            self._store_filter.setEnabled(False)
             self._employee_filter.hide()
 
         self._date_filter_check = QCheckBox("Фильтр по дате")
-        self._date_filter_check.toggled.connect(self.refresh)
+        self._date_filter_check.toggled.connect(self._refresh_rows)
         self._date_from = QDateEdit(date.today() - timedelta(days=30))
         self._date_from.setCalendarPopup(True)
         self._date_to = QDateEdit(date.today())
         self._date_to.setCalendarPopup(True)
-        self._date_from.dateChanged.connect(self.refresh)
-        self._date_to.dateChanged.connect(self.refresh)
+        self._date_from.dateChanged.connect(self._refresh_rows)
+        self._date_to.dateChanged.connect(self._refresh_rows)
 
         new_sale_button = QPushButton("Новая продажа")
         new_sale_button.clicked.connect(self._on_new_sale)
@@ -117,31 +100,46 @@ class SalesWidget(QWidget):
         layout.addWidget(self._table)
         self.setLayout(layout)
 
-        self.refresh()
-
     def _on_filter_text_changed(self, text: str) -> None:
         if not text.strip():
-            self.refresh()
+            self._refresh_rows()
 
     def _selected_store_id(self) -> int | None:
         if not self._actor.is_admin:
             return self._actor.store_id
-        text = self._store_filter.currentText().strip()
-        if not text:
-            return None
-        idx = self._store_filter.findText(text)
-        return self._store_filter.itemData(idx) if idx >= 0 else None
+        return self._store_filter.itemData(selected_option_index(self._store_filter))
 
     def _selected_employee_id(self) -> int | None:
         if not self._actor.is_admin:
             return None
-        text = self._employee_filter.currentText().strip()
-        if not text:
-            return None
-        idx = self._employee_filter.findText(text)
-        return self._employee_filter.itemData(idx) if idx >= 0 else None
+        return self._employee_filter.itemData(selected_option_index(self._employee_filter))
+
+    def _reload_filters(self) -> None:
+        stores = self._store_service.list_stores()
+        if self._actor.is_admin:
+            users = self._user_service.list_users()
+            replace_options(
+                self._store_filter,
+                [("Все магазины", None)] + [(f"{s.name} ({s.address})", s.id) for s in stores],
+            )
+            replace_options(
+                self._employee_filter,
+                [("Все сотрудники", None)] + [(user.full_name, user.id) for user in users],
+            )
+        else:
+            store_id = self._actor.store_id
+            name = next((store.name for store in stores if store.id == store_id), "—")
+            replace_options(self._store_filter, [(name, store_id)])
 
     def refresh(self) -> None:
+        try:
+            self._reload_filters()
+        except (AppError, SQLAlchemyError) as exc:
+            QMessageBox.warning(self, "Продажи", describe_error(exc))
+            return
+        self._refresh_rows()
+
+    def _refresh_rows(self) -> None:
         date_from = self._date_from.date().toPython() if self._date_filter_check.isChecked() else None
         date_to = self._date_to.date().toPython() if self._date_filter_check.isChecked() else None
         try:
@@ -164,11 +162,14 @@ class SalesWidget(QWidget):
             self._table.setItem(row, 4, QTableWidgetItem(f"{sale.total_amount:.2f}"))
 
     def _on_new_sale(self) -> None:
-        if self._actor.is_admin:
+        try:
             stores = self._store_service.list_stores(only_active=True)
-        else:
-            stores = [s for s in self._store_service.list_stores() if s.id == self._actor.store_id]
-        products = self._product_service.search(only_active=True)
+            if not self._actor.is_admin:
+                stores = [store for store in stores if store.id == self._actor.store_id]
+            products = self._product_service.search(only_active=True)
+        except (AppError, SQLAlchemyError) as exc:
+            QMessageBox.warning(self, "Продажа", describe_error(exc))
+            return
         if not stores or not products:
             QMessageBox.information(
                 self,

@@ -337,8 +337,8 @@ PurchasesWidget._on_new_purchase()
 Из корня репозитория:
 
 ```bash
-docker compose up -d                 # 1. поднять PostgreSQL
-cp .env.example .env                 # 2. настроить подключение
+cp .env.example .env                 # 1. задать пароли в .env
+docker compose up -d                 # 2. поднять PostgreSQL
 cd client
 python -m venv .venv && .venv\Scripts\activate
 pip install -r requirements.txt      # 3. зависимости
@@ -350,7 +350,7 @@ python -m app.tools.db_secret genkey # 6. мастер-ключ для шифр�
 python -m app.main                   # 7. запуск клиента (откроется окно подключения)
 ```
 
-Подробности — в [README.md](README.md).
+Настройка пароля и прав роли клиента описана в [README.md](README.md).
 
 ## 11. Сборка EXE
 

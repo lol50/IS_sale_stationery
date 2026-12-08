@@ -93,10 +93,12 @@ class UsersWidget(QWidget):
         layout.addWidget(self._table)
         self.setLayout(layout)
 
-        self.refresh()
-
     def refresh(self) -> None:
-        self._users = list(self._service.list_users())
+        try:
+            self._users = list(self._service.list_users())
+        except (AppError, SQLAlchemyError) as exc:
+            QMessageBox.warning(self, "Сотрудники", describe_error(exc))
+            return
         self._table.setRowCount(len(self._users))
         for row, user in enumerate(self._users):
             self._table.setItem(row, 0, QTableWidgetItem(str(user.id)))
@@ -115,11 +117,19 @@ class UsersWidget(QWidget):
         user_id = int(self._table.item(row, 0).text())
         return next(u for u in self._users if u.id == user_id)
 
-    def _active_stores(self):
-        return self._store_service.list_stores(only_active=True)
+    def _stores_for_dialog(self, current_store_id: int | None = None):
+        return [
+            store for store in self._store_service.list_stores()
+            if store.is_active or store.id == current_store_id
+        ]
 
     def _on_add(self) -> None:
-        dialog = UserDialog(self._active_stores(), self)
+        try:
+            stores = self._stores_for_dialog()
+        except (AppError, SQLAlchemyError) as exc:
+            QMessageBox.warning(self, "Сотрудник", describe_error(exc))
+            return
+        dialog = UserDialog(stores, self)
         if dialog.exec():
             try:
                 self._service.create(
@@ -139,7 +149,12 @@ class UsersWidget(QWidget):
         if user is None:
             QMessageBox.information(self, "Сотрудник", "Выберите сотрудника в таблице.")
             return
-        dialog = UserDialog(self._active_stores(), self, user=user)
+        try:
+            stores = self._stores_for_dialog(user.store_id)
+        except (AppError, SQLAlchemyError) as exc:
+            QMessageBox.warning(self, "Сотрудник", describe_error(exc))
+            return
+        dialog = UserDialog(stores, self, user=user)
         if dialog.exec():
             try:
                 self._service.update(

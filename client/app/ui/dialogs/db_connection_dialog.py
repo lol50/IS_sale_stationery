@@ -53,7 +53,7 @@ class DbConnectionDialog(QDialog):
         self._port_spin.setRange(1, 65535)
         self._port_spin.setValue(profile.port if profile else int(os.getenv("DATABASE_PORT", "5432")))
         self._name_edit = QLineEdit(profile.name if profile else os.getenv("DATABASE_NAME", "stationery"))
-        self._user_edit = QLineEdit(profile.user if profile else os.getenv("DATABASE_USER", "stationery"))
+        self._user_edit = QLineEdit(profile.user if profile else "stationery_client")
 
         self._password_edit = QLineEdit()
         self._password_edit.setEchoMode(QLineEdit.Password)

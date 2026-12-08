@@ -117,6 +117,13 @@ class MainWindow(QMainWindow):
             )
         )
         self.setStatusBar(status_bar)
+        tabs.currentChanged.connect(self._refresh_tab)
+        self._refresh_tab(tabs.currentIndex())
+
+    def _refresh_tab(self, index: int) -> None:
+        tab = self.centralWidget().widget(index)
+        if tab is not None:
+            tab.refresh()
 
     def closeEvent(self, event) -> None:  # noqa: N802 (Qt override)
         confirm = QMessageBox.question(self, "Выход", "Завершить работу приложения?")
