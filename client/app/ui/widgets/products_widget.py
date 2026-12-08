@@ -19,7 +19,7 @@ from sqlalchemy.exc import SQLAlchemyError
 from app.services.exceptions import AppError, describe_error
 from app.services.product_service import ProductService
 from app.ui.dialogs.product_dialog import ProductDialog
-from app.ui.widgets.searchable_combo import make_searchable  # <-- Добавлен импорт
+from app.ui.widgets.searchable_combo import make_searchable, replace_options, selected_option_index
 
 
 class ProductsWidget(QWidget):
@@ -33,16 +33,13 @@ class ProductsWidget(QWidget):
 
         self._search_edit = QLineEdit()
         self._search_edit.setPlaceholderText("Поиск по названию или артикулу...")
-        self._search_edit.textChanged.connect(self.refresh)
+        self._search_edit.textChanged.connect(self._refresh_rows)
 
         self._category_filter = QComboBox()
         # Делаем комбобокс редактируемым с автодополнением
         make_searchable(self._category_filter, placeholder="Все категории (поиск)...")
 
-        # Подключаем сигналы: выбор из списка и ручной ввод
-        self._category_filter.currentIndexChanged.connect(self.refresh)
-        if self._category_filter.lineEdit():
-            self._category_filter.lineEdit().textChanged.connect(self._on_category_text_changed)
+        self._category_filter.editTextChanged.connect(self._refresh_rows)
 
         self._table = QTableWidget(0, 6)
         self._table.setHorizontalHeaderLabels(
@@ -119,49 +116,42 @@ class ProductsWidget(QWidget):
         layout.addWidget(self._table)
         self.setLayout(layout)
 
-        self._reload_categories()
-        self.refresh()
-
-    def _on_category_text_changed(self, text: str) -> None:
-        """Обновляет таблицу при ручном вводе в поле категории."""
-        # Если введен точный текст из списка, сработает currentIndexChanged,
-        # но для свободного ввода (частичного совпадения) обновляем принудительно.
-        self.refresh()
-
     def _reload_categories(self) -> None:
         self._categories = list(self._category_service.list_categories())
-        self._category_filter.blockSignals(True)
-        self._category_filter.clear()
-        self._category_filter.addItem("Все категории", userData=None)
-        for category in self._categories:
-            self._category_filter.addItem(category.name, userData=category.id)
-        self._category_filter.blockSignals(False)
+        replace_options(
+            self._category_filter,
+            [("Все категории", None)] + [(category.name, category.id) for category in self._categories],
+        )
 
     def refresh(self) -> None:
+        try:
+            self._reload_categories()
+        except (AppError, SQLAlchemyError) as exc:
+            QMessageBox.warning(self, "Товары", describe_error(exc))
+            return
+        self._refresh_rows()
+
+    def _refresh_rows(self) -> None:
         text = self._search_edit.text().strip() or None
+        category_text = self._category_filter.currentText().strip().casefold()
+        category_id = None
+        if category_text and category_text != "все категории":
+            index = selected_option_index(self._category_filter)
+            if index >= 0:
+                category_id = self._category_filter.itemData(index)
+            else:
+                category_id = next(
+                    (category.id for category in self._categories if category_text in category.name.casefold()),
+                    None,
+                )
 
-        # Получаем ID категории. Если введено название вручную, ищем совпадение.
-        category_id = self._category_filter.currentData()
-        if category_id is None:
-            # Пытаемся найти категорию по введенному тексту (если есть редактирование)
-            current_text = self._category_filter.currentText().strip()
-            if current_text and current_text != "Все категории":
-                # Ищем точное совпадение по названию
-                for cat in self._categories:
-                    if cat.name == current_text:
-                        category_id = cat.id
-                        break
-                # Если точного совпадения нет, можно искать по подстроке (опционально)
-                if category_id is None:
-                    for cat in self._categories:
-                        if current_text.lower() in cat.name.lower():
-                            category_id = cat.id
-                            break
-
-        only_active = not self._actor.is_admin
-        self._products = list(
-            self._service.search(text=text, category_id=category_id, only_active=only_active)
-        )
+        try:
+            self._products = list(self._service.search(
+                text=text, category_id=category_id, only_active=not self._actor.is_admin
+            ))
+        except (AppError, SQLAlchemyError) as exc:
+            QMessageBox.warning(self, "Товары", describe_error(exc))
+            return
         self._table.setRowCount(len(self._products))
         for row, product in enumerate(self._products):
             self._table.setItem(row, 0, QTableWidgetItem(str(product.id)))
@@ -179,6 +169,11 @@ class ProductsWidget(QWidget):
         return next(p for p in self._products if p.id == product_id)
 
     def _on_add(self) -> None:
+        try:
+            self._reload_categories()
+        except (AppError, SQLAlchemyError) as exc:
+            QMessageBox.warning(self, "Товар", describe_error(exc))
+            return
         if not self._categories:
             QMessageBox.information(self, "Товар", "Сначала создайте хотя бы одну категорию.")
             return
@@ -193,6 +188,11 @@ class ProductsWidget(QWidget):
                 QMessageBox.warning(self, "Товар", describe_error(exc))
 
     def _on_edit(self) -> None:
+        try:
+            self._reload_categories()
+        except (AppError, SQLAlchemyError) as exc:
+            QMessageBox.warning(self, "Товар", describe_error(exc))
+            return
         product = self._selected()
         if product is None:
             QMessageBox.information(self, "Товар", "Выберите товар в таблице.")

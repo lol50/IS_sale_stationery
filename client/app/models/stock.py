@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-from sqlalchemy import ForeignKey, Integer, UniqueConstraint
+from sqlalchemy import CheckConstraint, ForeignKey, Integer, UniqueConstraint
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.db.base import Base
@@ -14,7 +14,10 @@ if TYPE_CHECKING:
 
 class Stock(Base):
     __tablename__ = "stocks"
-    __table_args__ = (UniqueConstraint("store_id", "product_id", name="uq_stock_store_product"),)
+    __table_args__ = (
+        CheckConstraint("quantity >= 0", name="ck_stocks_quantity_nonnegative"),
+        UniqueConstraint("store_id", "product_id", name="uq_stock_store_product"),
+    )
 
     id: Mapped[int] = mapped_column(primary_key=True)
     store_id: Mapped[int] = mapped_column(ForeignKey("stores.id"), nullable=False)

@@ -86,10 +86,12 @@ class CategoriesWidget(QWidget):
         layout.addWidget(self._table)
         self.setLayout(layout)
 
-        self.refresh()
-
     def refresh(self) -> None:
-        self._categories = list(self._service.list_categories())
+        try:
+            self._categories = list(self._service.list_categories())
+        except (AppError, SQLAlchemyError) as exc:
+            QMessageBox.warning(self, "Категории", describe_error(exc))
+            return
         self._table.setRowCount(len(self._categories))
         for row, category in enumerate(self._categories):
             self._table.setItem(row, 0, QTableWidgetItem(str(category.id)))

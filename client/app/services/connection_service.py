@@ -5,10 +5,8 @@ from __future__ import annotations
 from sqlalchemy import create_engine, pool, text
 from sqlalchemy.exc import DBAPIError, SQLAlchemyError
 
-from app.core.config import DatabaseSettings
+from app.core.config import CONNECT_TIMEOUT_SECONDS, DatabaseSettings
 from app.services.exceptions import AppError
-
-CONNECT_TIMEOUT_SECONDS = 5
 
 
 class ConnectionCheckError(AppError):
@@ -51,7 +49,10 @@ def check_connection(settings: DatabaseSettings) -> None:
     )
     try:
         with engine.connect() as conn:
-            schema_ready = conn.execute(text("SELECT to_regclass('public.users') IS NOT NULL")).scalar()
+            schema_ready = conn.execute(text(
+                "SELECT to_regclass('public.users') IS NOT NULL "
+                "AND to_regclass('public.audit_log') IS NOT NULL"
+            )).scalar()
     except SQLAlchemyError as exc:
         raise ConnectionCheckError(_describe(exc)) from None
     finally:

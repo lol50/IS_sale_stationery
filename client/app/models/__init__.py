@@ -1,4 +1,5 @@
 from app.db.base import Base
+from app.models.audit_log import AuditLog
 from app.models.category import Category
 from app.models.enums import UserRole
 from app.models.product import Product
@@ -10,6 +11,7 @@ from app.models.supplier import Supplier
 from app.models.user import User
 
 __all__ = [
+    "AuditLog",
     "Base",
     "Category",
     "UserRole",

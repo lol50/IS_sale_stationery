@@ -36,8 +36,6 @@ class AuthService:
 
         with session_scope() as session:
             user = self._users.get_by_login(session, login.strip())
-            print(user)
-            print(verify_password(password, user.password_hash))
             if user is None or not verify_password(password, user.password_hash):
                 raise AuthenticationError("Неверный логин или пароль.")
             if not user.is_active:

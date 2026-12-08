@@ -23,7 +23,7 @@ from app.services.purchase_service import PurchaseItemInput, PurchaseService
 from app.services.store_service import StoreService
 from app.services.supplier_service import SupplierService
 from app.ui.dialogs.purchase_dialog import PurchaseDialog
-from app.ui.widgets.searchable_combo import make_searchable
+from app.ui.widgets.searchable_combo import make_searchable, replace_options, selected_option_index
 
 
 class PurchasesWidget(QWidget):
@@ -36,32 +36,21 @@ class PurchasesWidget(QWidget):
         self._product_service = ProductService()
 
         self._store_filter = QComboBox()
-        self._store_filter.addItem("Все магазины", userData=None)
-        for store in self._store_service.list_stores():
-            label = f"{store.name} ({store.address})" if getattr(store, "address", None) else store.name
-            self._store_filter.addItem(label, userData=store.id)
         make_searchable(self._store_filter, placeholder="Все магазины (поиск)...")
-        self._store_filter.activated.connect(self.refresh)
-        if self._store_filter.lineEdit():
-            self._store_filter.lineEdit().textChanged.connect(self._on_filter_text_changed)
-
         self._supplier_filter = QComboBox()
-        self._supplier_filter.addItem("Все поставщики", userData=None)
-        for supplier in self._supplier_service.list_suppliers():
-            self._supplier_filter.addItem(supplier.name, userData=supplier.id)
         make_searchable(self._supplier_filter, placeholder="Все поставщики (поиск)...")
-        self._supplier_filter.activated.connect(self.refresh)
-        if self._supplier_filter.lineEdit():
-            self._supplier_filter.lineEdit().textChanged.connect(self._on_filter_text_changed)
+        for combo in (self._store_filter, self._supplier_filter):
+            combo.activated.connect(self._refresh_rows)
+            combo.editTextChanged.connect(self._on_filter_text_changed)
 
         self._date_filter_check = QCheckBox("Фильтр по дате")
-        self._date_filter_check.toggled.connect(self.refresh)
+        self._date_filter_check.toggled.connect(self._refresh_rows)
         self._date_from = QDateEdit(date.today() - timedelta(days=30))
         self._date_from.setCalendarPopup(True)
         self._date_to = QDateEdit(date.today())
         self._date_to.setCalendarPopup(True)
-        self._date_from.dateChanged.connect(self.refresh)
-        self._date_to.dateChanged.connect(self.refresh)
+        self._date_from.dateChanged.connect(self._refresh_rows)
+        self._date_to.dateChanged.connect(self._refresh_rows)
 
         new_purchase_button = QPushButton("Новая поставка")
         new_purchase_button.clicked.connect(self._on_new_purchase)
@@ -105,27 +94,37 @@ class PurchasesWidget(QWidget):
         layout.addWidget(self._table)
         self.setLayout(layout)
 
-        self.refresh()
-
     def _on_filter_text_changed(self, text: str) -> None:
         if not text.strip():
-            self.refresh()
+            self._refresh_rows()
 
     def _selected_store_id(self) -> int | None:
-        text = self._store_filter.currentText().strip()
-        if not text:
-            return None
-        idx = self._store_filter.findText(text)
-        return self._store_filter.itemData(idx) if idx >= 0 else None
+        return self._store_filter.itemData(selected_option_index(self._store_filter))
 
     def _selected_supplier_id(self) -> int | None:
-        text = self._supplier_filter.currentText().strip()
-        if not text:
-            return None
-        idx = self._supplier_filter.findText(text)
-        return self._supplier_filter.itemData(idx) if idx >= 0 else None
+        return self._supplier_filter.itemData(selected_option_index(self._supplier_filter))
+
+    def _reload_filters(self) -> None:
+        stores = self._store_service.list_stores()
+        suppliers = self._supplier_service.list_suppliers()
+        replace_options(
+            self._store_filter,
+            [("Все магазины", None)] + [(f"{s.name} ({s.address})", s.id) for s in stores],
+        )
+        replace_options(
+            self._supplier_filter,
+            [("Все поставщики", None)] + [(supplier.name, supplier.id) for supplier in suppliers],
+        )
 
     def refresh(self) -> None:
+        try:
+            self._reload_filters()
+        except (AppError, SQLAlchemyError) as exc:
+            QMessageBox.warning(self, "Поставки", describe_error(exc))
+            return
+        self._refresh_rows()
+
+    def _refresh_rows(self) -> None:
         date_from = self._date_from.date().toPython() if self._date_filter_check.isChecked() else None
         date_to = self._date_to.date().toPython() if self._date_filter_check.isChecked() else None
         try:
@@ -150,9 +149,13 @@ class PurchasesWidget(QWidget):
             self._table.setItem(row, 4, QTableWidgetItem(f"{purchase.total_amount:.2f}"))
 
     def _on_new_purchase(self) -> None:
-        suppliers = self._supplier_service.list_suppliers()
-        stores = self._store_service.list_stores(only_active=True)
-        products = self._product_service.search(only_active=True)
+        try:
+            suppliers = self._supplier_service.list_suppliers()
+            stores = self._store_service.list_stores(only_active=True)
+            products = self._product_service.search(only_active=True)
+        except (AppError, SQLAlchemyError) as exc:
+            QMessageBox.warning(self, "Поставка", describe_error(exc))
+            return
         if not suppliers or not stores or not products:
             QMessageBox.information(
                 self,

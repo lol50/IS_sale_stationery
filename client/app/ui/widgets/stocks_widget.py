@@ -18,6 +18,7 @@ from sqlalchemy.exc import SQLAlchemyError
 from app.services.exceptions import AppError, describe_error
 from app.services.stock_service import StockService
 from app.services.store_service import StoreService
+from app.ui.widgets.searchable_combo import replace_options
 
 
 class StocksWidget(QWidget):
@@ -28,28 +29,12 @@ class StocksWidget(QWidget):
         self._store_service = StoreService()
 
         self._store_filter = QComboBox()
-        if actor.is_admin:
-            self._store_filter.addItem("Все магазины", userData=None)
-            for store in self._store_service.list_stores():
-                self._store_filter.addItem(store.name, userData=store.id)
-            self._store_filter.currentIndexChanged.connect(self.refresh)
-        else:
-            own_store = next(
-                (
-                    s
-                    for s in self._store_service.list_stores()
-                    if s.id == actor.store_id
-                ),
-                None,
-            )
-            self._store_filter.addItem(
-                own_store.name if own_store else "—", userData=actor.store_id
-            )
-            self._store_filter.setEnabled(False)
+        self._store_filter.setEnabled(actor.is_admin)
+        self._store_filter.currentIndexChanged.connect(self._refresh_rows)
 
         self._search_edit = QLineEdit()
         self._search_edit.setPlaceholderText("Поиск по товару...")
-        self._search_edit.textChanged.connect(self.refresh)
+        self._search_edit.textChanged.connect(self._refresh_rows)
 
         self._table = QTableWidget(0, 3)
         self._table.setHorizontalHeaderLabels(["Магазин", "Товар", "Количество"])
@@ -69,9 +54,23 @@ class StocksWidget(QWidget):
         layout.addWidget(self._table)
         self.setLayout(layout)
 
-        self.refresh()
-
     def refresh(self) -> None:
+        try:
+            stores = self._store_service.list_stores()
+        except (AppError, SQLAlchemyError) as exc:
+            QMessageBox.warning(self, "Остатки", describe_error(exc))
+            return
+
+        if self._actor.is_admin:
+            options = [("Все магазины", None)] + [(store.name, store.id) for store in stores]
+        else:
+            store_id = self._actor.store_id
+            name = next((store.name for store in stores if store.id == store_id), "—")
+            options = [(name, store_id)]
+        replace_options(self._store_filter, options)
+        self._refresh_rows()
+
+    def _refresh_rows(self) -> None:
         store_id = self._store_filter.currentData()
         text = self._search_edit.text().strip() or None
         try:

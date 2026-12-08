@@ -1,4 +1,4 @@
-# Собирает толстый клиент в единый исполняемый файл Windows (.exe) через PyInstaller.
+﻿# Собирает толстый клиент в единый исполняемый файл Windows (.exe) через PyInstaller.
 # Запуск: из PowerShell, находясь в каталоге client/:  .\build.ps1
 
 $ErrorActionPreference = "Stop"
@@ -9,10 +9,11 @@ Set-Location $ScriptDir
 if (-not (Test-Path ".venv")) {
     Write-Host "Виртуальное окружение .venv не найдено. Создаю..."
     python -m venv .venv
+    if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 }
 
-& ".\.venv\Scripts\python.exe" -m pip install --upgrade pip
 & ".\.venv\Scripts\python.exe" -m pip install -r requirements.txt
+if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
 # Ключ шифрования пароля БД встраивается в .exe. Без него собранное приложение
 # не сможет расшифровать выданный администратором пароль.
@@ -24,13 +25,8 @@ if (-not (Test-Path "master.key") -and -not $env:STATIONERY_MASTER_KEY) {
 & ".\.venv\Scripts\python.exe" -m app.tools.db_secret bake
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-& ".\.venv\Scripts\python.exe" -m PyInstaller `
-    --noconfirm `
-    --onefile `
-    --windowed `
-    --name StationeryStore `
-    --hidden-import app.core._master_key `
-    app\main.py
+& ".\.venv\Scripts\python.exe" -m PyInstaller --noconfirm StationeryStore.spec
+if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
 Write-Host ""
 Write-Host "Готово: dist\StationeryStore.exe"

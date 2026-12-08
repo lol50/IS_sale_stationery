@@ -23,8 +23,10 @@ class BaseRepository(Generic[ModelT]):
     def __init__(self, model: type[ModelT]) -> None:
         self.model = model
 
-    def get_by_id(self, session: Session, entity_id: int) -> ModelT | None:
-        return session.get(self.model, entity_id)
+    def get_by_id(
+        self, session: Session, entity_id: int, *, for_share: bool = False
+    ) -> ModelT | None:
+        return session.get(self.model, entity_id, with_for_update={"read": True} if for_share else None)
 
     def list_all(self, session: Session) -> Sequence[ModelT]:
         return session.scalars(select(self.model)).all()

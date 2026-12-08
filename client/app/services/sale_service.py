@@ -80,13 +80,15 @@ class SaleService:
         for item in items:
             if item.quantity <= 0:
                 raise ValidationError("Количество должно быть больше нуля.")
-            if item.price <= 0:
+            if not item.price.is_finite() or item.price <= 0:
                 raise ValidationError("Цена должна быть больше нуля.")
 
         with session_scope() as session:
-            store = self._stores.get_by_id(session, store_id)
+            store = self._stores.get_by_id(session, store_id, for_share=True)
             if store is None:
                 raise NotFoundError("Магазин не найден.")
+            if not store.is_active:
+                raise ValidationError("Магазин отключён. Продажу оформить нельзя.")
 
             total = Decimal("0")
             sale = Sale(
@@ -98,10 +100,17 @@ class SaleService:
             session.add(sale)
             session.flush()
 
-            for item in items:
-                product = self._products.get_by_id(session, item.product_id)
+            for item in sorted(items, key=lambda item: item.product_id):
+                product = self._products.get_by_id(session, item.product_id, for_share=True)
                 if product is None:
                     raise NotFoundError("Один из товаров не найден.")
+                if not product.is_active:
+                    raise ValidationError(f"Товар «{product.name}» отключён.")
+                if item.price != product.price:
+                    raise ValidationError(
+                        f"Цена товара «{product.name}» изменилась на {product.price:.2f}. "
+                        "Откройте форму продажи заново, чтобы загрузить актуальную цену."
+                    )
 
                 stock = self._stocks.get_by_store_and_product(
                     session, store_id, item.product_id, for_update=True
@@ -115,10 +124,10 @@ class SaleService:
                         sale_id=sale.id,
                         product_id=item.product_id,
                         quantity=item.quantity,
-                        price=item.price,
+                        price=product.price,
                     )
                 )
-                total += item.price * item.quantity
+                total += product.price * item.quantity
                 stock.quantity -= item.quantity
 
             sale.total_amount = total

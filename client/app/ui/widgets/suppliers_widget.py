@@ -88,10 +88,12 @@ class SuppliersWidget(QWidget):
         layout.addWidget(self._table)
         self.setLayout(layout)
 
-        self.refresh()
-
     def refresh(self) -> None:
-        self._suppliers = list(self._service.list_suppliers())
+        try:
+            self._suppliers = list(self._service.list_suppliers())
+        except (AppError, SQLAlchemyError) as exc:
+            QMessageBox.warning(self, "Поставщики", describe_error(exc))
+            return
         self._table.setRowCount(len(self._suppliers))
         for row, supplier in enumerate(self._suppliers):
             self._table.setItem(row, 0, QTableWidgetItem(str(supplier.id)))

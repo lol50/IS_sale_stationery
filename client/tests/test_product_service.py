@@ -3,7 +3,10 @@ from __future__ import annotations
 from decimal import Decimal
 
 import pytest
+from sqlalchemy import select
 
+from app.db.session import session_scope
+from app.models.audit_log import AuditLog
 from app.models.category import Category
 from app.services.auth_service import CurrentUser
 from app.services.exceptions import DuplicateError, PermissionDeniedError, ValidationError
@@ -16,6 +19,12 @@ def test_create_product(admin_actor: CurrentUser, category: Category):
     assert product.id is not None
     assert product.sku == "PN-001"
     assert product.is_active is True
+
+    with session_scope() as session:
+        entry = session.scalars(select(AuditLog)).one()
+        assert entry.user_login == admin_actor.login
+        assert entry.action == "PRODUCT_CREATED"
+        assert product.name in entry.details
 
 
 def test_create_duplicate_sku_rejected(admin_actor: CurrentUser, category: Category):

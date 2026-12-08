@@ -4,7 +4,7 @@ from datetime import datetime
 from decimal import Decimal
 from typing import TYPE_CHECKING
 
-from sqlalchemy import DateTime, ForeignKey, Integer, Numeric
+from sqlalchemy import CheckConstraint, DateTime, ForeignKey, Integer, Numeric
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from sqlalchemy.sql import func
 
@@ -18,6 +18,9 @@ if TYPE_CHECKING:
 
 class Sale(Base):
     __tablename__ = "sales"
+    __table_args__ = (
+        CheckConstraint("total_amount >= 0 AND total_amount <> 'NaN'::numeric", name="ck_sales_total_nonnegative"),
+    )
 
     id: Mapped[int] = mapped_column(primary_key=True)
     store_id: Mapped[int] = mapped_column(ForeignKey("stores.id"), nullable=False)
@@ -37,6 +40,10 @@ class Sale(Base):
 
 class SaleItem(Base):
     __tablename__ = "sale_items"
+    __table_args__ = (
+        CheckConstraint("quantity > 0", name="ck_sale_items_quantity_positive"),
+        CheckConstraint("price > 0 AND price <> 'NaN'::numeric", name="ck_sale_items_price_positive"),
+    )
 
     id: Mapped[int] = mapped_column(primary_key=True)
     sale_id: Mapped[int] = mapped_column(ForeignKey("sales.id"), nullable=False)

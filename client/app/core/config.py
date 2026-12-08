@@ -36,6 +36,8 @@ def _load_env() -> None:
 
 _load_env()
 
+CONNECT_TIMEOUT_SECONDS = 5
+
 
 @dataclass(frozen=True)
 class DatabaseSettings:
@@ -67,7 +69,7 @@ def get_database_settings() -> DatabaseSettings:
     """
     from app.core.crypto import decrypt_secret, is_encrypted_token
 
-    password = os.getenv("DATABASE_PASSWORD", "stationery")
+    password = os.getenv("DATABASE_PASSWORD", "")
     if is_encrypted_token(password):
         password = decrypt_secret(password)
     return DatabaseSettings(

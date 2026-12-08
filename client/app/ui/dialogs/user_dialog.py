@@ -77,7 +77,7 @@ class UserDialog(QDialog):
 
         ok_btn = buttons.button(QDialogButtonBox.Ok)
         if ok_btn:
-            ok_btn.setText("Оформить продажу")
+            ok_btn.setText("Сохранить")
             ok_btn.setStyleSheet("""
                         QPushButton {
                             background-color: #BAF3C6;

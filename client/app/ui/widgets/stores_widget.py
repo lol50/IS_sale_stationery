@@ -86,10 +86,12 @@ class StoresWidget(QWidget):
         layout.addWidget(self._table)
         self.setLayout(layout)
 
-        self.refresh()
-
     def refresh(self) -> None:
-        self._stores = list(self._service.list_stores())
+        try:
+            self._stores = list(self._service.list_stores())
+        except (AppError, SQLAlchemyError) as exc:
+            QMessageBox.warning(self, "Магазины", describe_error(exc))
+            return
         self._table.setRowCount(len(self._stores))
         for row, store in enumerate(self._stores):
             self._table.setItem(row, 0, QTableWidgetItem(str(store.id)))
